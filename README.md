@@ -70,9 +70,3 @@ Embedded C · Verilog HDL · Microcontroller Architecture
 
 ### 📫 Reach Me
 - **Email:** @Akhilnyathani07
-
----
-
-<p align="center">
-  <i>Curious mind. Engineering mindset. Always building.</i>
-</p>
